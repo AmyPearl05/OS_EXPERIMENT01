@@ -1,0 +1,1 @@
+NOT PASSED AS A SINGLE SCRIPT. The supplied linux_commands.sh includes explanatory prose and interactive instructions mixed with shell commands. bash -n reported a syntax error at the explanatory text on line 64. Source was not modified; run the listed commands individually as instructed.
